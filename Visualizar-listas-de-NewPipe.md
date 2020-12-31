@@ -1,4 +1,6 @@
-Para visualizar las listas de NewPipe, debes colocar la base de datos 'newpipe.db' en la carpeta 'Descargas' y luego refrescar la pantalla del script. Para ello:
+Para visualizar las listas de NewPipe, debes colocar la base de datos 'newpipe.db' en la carpeta 'Descargas' y luego refrescar la pantalla del script.
+
+## Pasos para hacerlo:
 
 ###
 #### 1.- Exporta la base de datos
