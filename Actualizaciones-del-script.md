@@ -1,6 +1,6 @@
 ### ACTUALIZACIONES DEL SCRIPT:
 #### NO ACTUALIZAR
-  - Para detener la verificación de actualizaciónes del script al abrir Termux, ingresa 'noac' (sin comillas) y da Enter.
+  - Para detener la verificación de actualizaciónes del script al abrir Termux, ingresa '**noac**' (sin comillas) y da Enter.
 <img src="https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Actualizaciones/noac-enter.png?raw=true" width="380" height="824">
 
 ###
@@ -13,7 +13,7 @@ Al dar Enter, la flecha selectora se posiciona en la opción 'noac'. Ahora Ya no
 
 ---
 #### ACTUALIZAR
-  - Para activar la verificación de actualizaciónes del script al abrir Termux, ingresa 'siac' (sin comillas) y da Enter.
+  - Para activar la verificación de actualizaciónes del script al abrir Termux, ingresa '**siac**' (sin comillas) y da Enter.
 <img src="https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Actualizaciones/siac.png?raw=true" width="380" height="824">
 
 ###
