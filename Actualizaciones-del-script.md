@@ -5,7 +5,7 @@
 
 ###
 ### 
-Al dar Enter, la flecha selectora se posiciona en la opción 'noac'. Ahora Ya no revisará actualizaciones al iniciar.
+Al dar Enter, la flecha selectora se posiciona en la opción 'noac'. Ya no revisará actualizaciones al iniciar.
 ###
 ###
 
