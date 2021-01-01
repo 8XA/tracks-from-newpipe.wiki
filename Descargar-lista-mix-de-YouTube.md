@@ -11,7 +11,7 @@ Los mix son listas personalizadas que YouTube arma basado en tus intereses, no p
 ###  
 ###  
 
-- Abre el mix desde el navegador y asegúrate de que puedes hacer scroll entre todos los videos que componen la lista.
+- Abre el mix desde el navegador y asegúrate de que puedes hacer scroll a través de todos los videos que componen la lista.
     - Si la lista no aparece completa, selecciona el último video de la lista. De esa manera cargarán más videos hacia abajo.
 
 ![](https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Descarga%20mix%20YouTube/scroll.gif?raw=true)
