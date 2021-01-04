@@ -5,11 +5,11 @@ Una vez que [visualizas](https://github.com/8XA/tracks-from-newpipe/wiki/Visuali
 
 #### En el siguiente ejemplo se comienza la descarga de la lista número 4:
 
-![](https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Descarga%20NewPipe/download-from-newpipe.gif?raw=true)
+![](https://github.com/8XA/tracks-from-newpipe/blob/manual/wiki_images/Descarga%20NewPipe/download-from-newpipe.gif?raw=true)
 
 ###
 
 ---
 #### Al finalizar el proceso, la lista estará en la carpeta de 'Música':
 
-<img src="https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Descarga%20NewPipe/Musica.png?raw=true" width="380" height="824">
+<img src="https://github.com/8XA/tracks-from-newpipe/blob/manual/wiki_images/Descarga%20NewPipe/Musica.png?raw=true" width="380" height="824">
