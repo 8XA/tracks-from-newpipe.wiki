@@ -6,7 +6,7 @@ Los mix son listas personalizadas que YouTube arma basado en tus intereses, no p
 #### Descarga la información del mix:
 - Abre google chrome y verifica que estás logueado con la cuenta a la que pertenece el mix.
 
-<img src="https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Descarga%20mix%20YouTube/login.png?raw=true" width="380" height="824"> <img src="https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Descarga%20mix%20YouTube/login2.png?raw=true" width="380" height="824">
+<img src="https://github.com/8XA/tracks-from-newpipe/blob/manual/wiki_images/Descarga%20mix%20YouTube/login.png?raw=true" width="380" height="824"> <img src="https://github.com/8XA/tracks-from-newpipe/blob/manual/wiki_images/Descarga%20mix%20YouTube/login2.png?raw=true" width="380" height="824">
 ###  
 ###  
 
@@ -14,7 +14,7 @@ Los mix son listas personalizadas que YouTube arma basado en tus intereses, no p
 - Abre el mix desde el navegador y asegúrate de que puedes hacer scroll a través de todos los videos que componen la lista.
     - Si la lista no aparece completa, selecciona el último video de la lista. De esa manera cargarán más videos hacia abajo.
 
-![](https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Descarga%20mix%20YouTube/scroll.gif?raw=true)
+![](https://github.com/8XA/tracks-from-newpipe/blob/manual/wiki_images/Descarga%20mix%20YouTube/scroll.gif?raw=true)
 ###
 ###
 
@@ -24,14 +24,14 @@ Los mix son listas personalizadas que YouTube arma basado en tus intereses, no p
     - Click en el icono de descarga.
 - Opcional: Ahora puedes cerrar sesión y/o cerrar el navegador.
 
-![](https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Descarga%20mix%20YouTube/descarga.gif?raw=true)
+![](https://github.com/8XA/tracks-from-newpipe/blob/manual/wiki_images/Descarga%20mix%20YouTube/descarga.gif?raw=true)
 ###  
 ###    
 
 ---
 #### Renombra el archivo descargado a 'yt' (sin comillas) y asegúrate que se localice en la carpeta de 'Descargas'.
 
-![](https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Descarga%20mix%20YouTube/renombrar.gif?raw=true)
+![](https://github.com/8XA/tracks-from-newpipe/blob/manual/wiki_images/Descarga%20mix%20YouTube/renombrar.gif?raw=true)
 ###
 ###
 
@@ -41,11 +41,11 @@ Los mix son listas personalizadas que YouTube arma basado en tus intereses, no p
 - Te pedirá un nombre de carpeta. Ingrésalo.
 - Espera a que finalice la descarga.
 
-![](https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Descarga%20mix%20YouTube/mix.gif?raw=true)
+![](https://github.com/8XA/tracks-from-newpipe/blob/manual/wiki_images/Descarga%20mix%20YouTube/mix.gif?raw=true)
 ###
 ###
 
 ---
 #### Tu lista aparecerá en la carpeta de música:
 
-<img src="https://github.com/8XA/tracks-from-newpipe/blob/develop/wiki_images/Descarga%20mix%20YouTube/carpeta%20mix.png?raw=true" width="380" height="824">
+<img src="https://github.com/8XA/tracks-from-newpipe/blob/manual/wiki_images/Descarga%20mix%20YouTube/carpeta%20mix.png?raw=true" width="380" height="824">
