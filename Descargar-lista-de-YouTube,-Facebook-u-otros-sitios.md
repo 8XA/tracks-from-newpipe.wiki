@@ -1,5 +1,6 @@
 - Ingresa la URL del video o de la lista de reproducción a descargar y da Enter.
-    - El soporte no se limita a YouTube, puedes probar con enlaces de otros sitios de video.
+    - El soporte no se limita a YouTube y Facebook, puedes probar con enlaces de otros sitios de video.
+    * Debe ser una URL pública, es decir. Debe ser una URL con la cual pueda verse el video aún sin estar logueado.
 - Ingresa un nombre de carpeta y da Enter.
 - Espera a que finalice la descarga.
 
